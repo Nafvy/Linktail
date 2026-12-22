@@ -9,7 +9,9 @@ export async function createServerSupabase() {
     {
       cookies: {
         getAll: () => store.getAll(),
-        setAll: (items) => items.forEach(({ name, value, options }) => store.set(name, value, options)),
+        setAll: (items: { name: string; value: string; options: Parameters<typeof store.set>[2] }[]) => {
+          items.forEach(({ name, value, options }) => store.set(name, value, options));
+        },
       },
     },
   );
