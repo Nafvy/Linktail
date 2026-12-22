@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <main className="auth-wrap"><section className="auth-card"><div className="eyebrow">404 · Profile unavailable</div><h1>Profil tidak ditemukan</h1><p>Username salah, profil belum tersedia, atau profil sedang dinonaktifkan.</p><Link className="btn" href="/">Kembali</Link></section></main>;}
